@@ -1,0 +1,28 @@
+Employee_ID,Employee_Name,Gender,City,Joining_Date,Age,Salary,Department
+EMP001,Aarav Mehta,Male,Mumbai,2022-01-15,25,65000,IT
+EMP002,riya sharma,F, mumbai ,15/02/2022,28,72000,Finance
+EMP003,KABIR SINGH,male,DELHI,Mar 10 2022,31,81000,IT
+EMP004,Ananya Das,Female,Bengaluru,2022/04/05,27,68000,HR
+EMP005,Ishaan Patel,M,PUNE,2022-05-20,,59000,Sales
+EMP006,Meera Nair,female,Chennai,21-06-2022,29,,Finance
+EMP007,Dev Malhotra,Male,Hyderabad,2022-07-11,34,95000,IT
+EMP008,Sara Khan,FEMALE,Delhi ,"Aug 19, 2022",26,62000,HR
+EMP009,Arjun Rao,M,Bengaluru,2022-09-01,150,88000,Sales
+EMP010,Nisha Verma,Female,Pune,2022-10-14,30,-5000,Finance
+EMP011,Vihaan Gupta,Male,Mumbai,2022-11-03,32,250000,IT
+EMP012,Tara Bose,F,Kolkata,2022-12-09,24,54000,HR
+EMP013,Aditya Joshi,Male,Jaipur,2023-01-17,35,91000,Sales
+EMP014,Diya Iyer,Female,Chennai,2023-02-22,27,70000,Finance
+EMP015,Rehan Ali,M,Lucknow,2023-03-08,33,83000,IT
+EMP016,Pooja Roy,female,Kolkata,not available,29,61000,HR
+EMP017,Neil Fernandes,Male,Goa,2023-05-19,38,105000,Sales
+EMP018,Kavya Menon,F,,2023-06-27,26,67000,Finance
+EMP019,Rohan Kapoor,Male,Noida,2023-07-13,41,112000,IT
+EMP020,Mira Sen,Female,Gurgaon,2023-08-04,28,73000,HR
+EMP021,Aarav Mehta,Male,Mumbai,2022-01-15,25,65000,IT
+EMP022,Sana Qureshi,F, Jaipur ,2023-09-12,31,78000,Sales
+EMP023,Kabir Singh,M,Delhi,2022-03-10,31,81000,IT
+EMP024,Ira Chawla,Female,Noida,2023-10-21,,69000,HR
+EMP025,Yash Sethi,Male,Pune,2023-11-02,36,99000,Sales
+EMP004,Ananya Das,Female,Bengaluru,2022/04/05,27,68000,HR
+EMP008,Sara Khan,FEMALE,Delhi ,"Aug 19, 2022",26,62000,HR

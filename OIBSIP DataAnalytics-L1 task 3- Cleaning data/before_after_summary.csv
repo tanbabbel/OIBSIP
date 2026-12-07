@@ -1,0 +1,6 @@
+Metric,Before cleaning,After cleaning
+Row count,27.0,24.0
+Null cell count,4.0,0.0
+Exact duplicate row count,2.0,0.0
+Repeated Employee_ID count,2.0,0.0
+Expected dtype accuracy (%),25.0,100.0
