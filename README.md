@@ -9,7 +9,7 @@ Task submissions for the Oasis Infobyte Internship Program (OIBSIP).
 |---|------|--------|
 | 1 | Exploratory Data Analysis on Retail Sales Data | [Task 1 Retail_sales_dataset] |
 
-## Task 1: Retail Sales EDA
+## OIBSIP/DataAnalytics-L1- Task 1 EDA RetailSales/
 
 - Tech stack: Python, pandas, matplotlib, seaborn, scipy, Jupyter Notebook
 - Dataset:[Retail Sales Dataset (Kaggle)](https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset), 1,000 transactions from 2023
