@@ -1,0 +1,25 @@
+Employee_ID,Employee_Name,Gender,City,Joining_Date,Age,Salary,Department,Age_Outlier_Flag,Salary_Outlier_Flag
+EMP001,Aarav Mehta,Male,Mumbai,2022-01-15,25,65000.0,It,False,False
+EMP002,Riya Sharma,Female,Mumbai,2022-02-15,28,72000.0,Finance,False,False
+EMP003,Kabir Singh,Male,Delhi,2022-03-10,31,81000.0,It,False,False
+EMP004,Ananya Das,Female,Bengaluru,2022-04-05,27,68000.0,Hr,False,False
+EMP005,Ishaan Patel,Male,Pune,2022-05-20,29,59000.0,Sales,False,False
+EMP006,Meera Nair,Female,Chennai,2022-06-21,29,73000.0,Finance,False,False
+EMP007,Dev Malhotra,Male,Hyderabad,2022-07-11,34,95000.0,It,False,False
+EMP008,Sara Khan,Female,Delhi,2022-08-19,26,62000.0,Hr,False,False
+EMP009,Arjun Rao,Male,Bengaluru,2022-09-01,29,88000.0,Sales,False,False
+EMP010,Nisha Verma,Female,Pune,2022-10-14,30,73000.0,Finance,False,False
+EMP011,Vihaan Gupta,Male,Mumbai,2022-11-03,32,250000.0,It,False,True
+EMP012,Tara Bose,Female,Kolkata,2022-12-09,24,54000.0,Hr,False,False
+EMP013,Aditya Joshi,Male,Jaipur,2023-01-17,35,91000.0,Sales,False,False
+EMP014,Diya Iyer,Female,Chennai,2023-02-22,27,70000.0,Finance,False,False
+EMP015,Rehan Ali,Male,Lucknow,2023-03-08,33,83000.0,It,False,False
+EMP017,Neil Fernandes,Male,Goa,2023-05-19,38,105000.0,Sales,False,False
+EMP018,Kavya Menon,Female,Mumbai,2023-06-27,26,67000.0,Finance,False,False
+EMP019,Rohan Kapoor,Male,Noida,2023-07-13,41,112000.0,It,True,False
+EMP020,Mira Sen,Female,Gurgaon,2023-08-04,28,73000.0,Hr,False,False
+EMP021,Aarav Mehta,Male,Mumbai,2022-01-15,25,65000.0,It,False,False
+EMP022,Sana Qureshi,Female,Jaipur,2023-09-12,31,78000.0,Sales,False,False
+EMP023,Kabir Singh,Male,Delhi,2022-03-10,31,81000.0,It,False,False
+EMP024,Ira Chawla,Female,Noida,2023-10-21,29,69000.0,Hr,False,False
+EMP025,Yash Sethi,Male,Pune,2023-11-02,36,99000.0,Sales,False,False
