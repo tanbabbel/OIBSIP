@@ -84,6 +84,3 @@ The notebook reads `messy_employee_data.csv` from the project folder and writes 
 
 ## Skills demonstrated
 Data profiling · Data wrangling · Missing-value treatment · Duplicate handling · Text standardisation · Date parsing · Data validation · IQR outlier detection · Data type management · Reproducible reporting · CSV export
-
-## Author
-Add your name and LinkedIn/GitHub profile links here before publishing.
