@@ -119,6 +119,3 @@ The notebook prints MSE, RMSE, and R² for the held-out test set. It also produc
 
 Linear Regression assumes a linear relationship between the encoded input features and the target. Model scores and coefficient values should be interpreted in the context of this dataset; they do not guarantee accurate prices for every real-world property. The dataset may not contain all factors that influence house prices.
 
-## Author
-
-Created as a machine learning practice project using the dataset supplied with the assignment.
